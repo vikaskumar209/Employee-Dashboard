@@ -1,0 +1,271 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.dashboard-container {
+  padding: 25px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 20px;
+}
+
+.dashboard-header h2 {
+  margin: 0;
+  flex: 1;
+}
+
+.add-btn {
+  background: #5b5bf6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  min-width: fit-content;
+  width: 20px;
+}
+
+.add-btn:hover {
+  background: #4a4ae0;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.stat-card h3 {
+  margin: 5px 0 0;
+  font-size: 22px;
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: white;
+}
+
+.icon.purple {
+  background: #6366f1;
+}
+
+.icon.green {
+  background: #10b981;
+}
+
+.icon.red {
+  background: #ef4444;
+}
+.table-header-section {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-top: 18px;
+}
+
+.search-bar {
+  flex: 1;
+  position: relative;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  pointer-events: none;
+  font-size: 16px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 10px 16px 10px 40px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #f9fafb;
+}
+
+.search-bar input::placeholder {
+  color: #9ca3af;
+}
+
+.table-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.filter-select {
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+  color: #374151;
+}
+
+.filter-select:hover {
+  border-color: #d1d5db;
+}
+
+.export-btn {
+  background: #6366f1;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.export-btn:hover {
+  background: #5558e3;
+}
+
+.print-btn {
+  background: white;
+  border: 1px solid #e5e7eb;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #374151;
+}
+
+.print-btn:hover {
+  border-color: #d1d5db;
+  background: #f9fafb;
+}
+
+.employee-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-img {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.emp-id {
+  color: #9ca3af;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.status-badge .active {
+  color: #10b981;
+  font-weight: 500;
+}
+
+.status-badge .inactive {
+  color: #ef4444;
+  font-weight: 500;
+}
+
+.action-icons {
+  display: flex;
+  gap: 8px;
+  width: 15px;
+}
+.action-btn {
+  background: transparent !important;
+  border: black !important;
+  outline: none !important;
+  box-shadow: none !important;
+  cursor: pointer;
+  padding: 0;              /* 🔥 IMPORTANT */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.action-btn:active {
+  background: transparent !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.edit-btn:hover {
+  color: #3434af;
+}
+
+.delete-btn:hover {
+  color: #ef4444;
+}
+
+table {
+  background: white !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+
+thead {
+  background: #f9fafb !important;
+}
+
+thead th {
+  font-weight: 600;
+  color: #6b7280;
+  font-size: 12px;
+  text-transform: uppercase;
+  padding: 15px !important;
+  border-bottom: 1px solid #e5e7eb !important;
+}
+
+tbody td {
+  padding: 15px !important;
+  border-bottom: 1px solid #f3f4f6 !important;
+}
+
+tbody tr:hover {
+  background: #f9fafb !important;
+}
+
+tbody tr:last-child td {
+  border-bottom: none !important;
+}

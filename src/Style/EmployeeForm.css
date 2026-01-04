@@ -1,0 +1,30 @@
+.upload-box {
+  border: 2px dashed #cfd8e3;
+  border-radius: 12px;
+  height: 140px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #7a869a;
+  cursor: pointer;
+}
+
+.upload-box span {
+  font-size: 28px;
+}
+
+.upload-box p {
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.form-switch .form-check-input {
+  width: 42px;
+  height: 22px;
+  cursor: pointer;
+}
+
+textarea {
+  resize: none;
+}
